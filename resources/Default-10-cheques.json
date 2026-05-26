@@ -1,0 +1,159 @@
+{
+   "templatefilename": "Template.rbd",
+   "encoderfont": "E13b",
+   "encoderposition":46,
+   "pages":
+   [
+
+{
+         "pagetype":"c",
+         "codeline":"o0001250o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001250" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001251o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001251" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001252o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001252" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001253o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001253" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001254o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001254" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001255o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001255" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001256o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001256" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001257o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001257" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001258o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001258" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+          ]
+},
+{
+         "pagetype":"c",
+         "codeline":"o0001259o a123t d12345o",
+         "fields":
+          [
+            { "field":1, "text": "0001259" },
+            { "field":2, "text": "text for variable field 2" },
+            { "field":3, "text": "text for variable field 3" },
+            { "field":4, "text": "text for variable field 4" },
+            { "field":5, "text": "text for variable field 5" },
+            { "field":6, "text": "text for variable field 6" },
+            { "field":7, "text": "text for variable field 7" },
+            { "field":8, "text": "text for variable field 8" }
+         ]
+      }
+   ]
+}

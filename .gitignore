@@ -1,0 +1,177 @@
+# Ignore Visual Studio temporary files, build results, and user-specific files
+.vs/
+.vscode/
+.claude/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.psess
+*.vsp
+*.vspx
+*.vspscc
+*.vsscc
+*.suo
+*.ncb
+*.sdf
+*.cache
+*.dbmdl
+
+# Build Folders
+[Bb]in/
+[Oo]bj/
+*/bin/
+*/obj/
+TestResults/
+build/
+publish/
+*.Publish.xml
+*.azurePubxml
+
+# Visual C++ temporary files
+*.VC.db
+*.VC.opendb
+ipch/
+*.ilk
+*.idb
+*.pdb
+*.ipdb
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+.nuget/
+.nuget/packages/
+packages.config
+
+# MSBuild generated
+*.log
+*.vspscc
+*.vssscc
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+.idea/**
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper*
+resharper-*
+
+# DotCover, Coverlet, other coverage tools
+*.coverage
+*.coveragexml
+coverage/
+coverage.*.xml
+.coveragehistory
+
+# Test results
+*.trx
+*.testresults
+TestResults/
+
+# SQL Server
+*.mdf
+*.ldf
+App_Data/*.mdf
+App_Data/*.ldf
+
+# IIS Express
+/.vs/Config/applicationhost.config
+/.vs/*/applicationhost.config
+IISExpress/
+IISExpressLogs/
+
+# User-specific files
+*.ide.*
+*.suo
+*.userprefs
+*.userosscache
+*.sln.docstates
+*.global
+
+# Visual Studio publish related
+*.Publish.xml
+*.pubxml.user
+*.azurePubxml
+*.publishsettings
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-debug.log
+
+# Bower
+bower_components/
+
+# Composer / PHP
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.swp
+
+# OS generated
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Certificates / secrets / credentials
+*.pfx
+*.snk
+secrets.json
+appsettings*.Development.json
+*.publishsettings
+.env
+.env.*
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Azure / cloud
+*.deployment
+*.scmignore
+
+# Coverage and profiling
+*.prof
+*.psess
+*.vsp
+*.vspx
+
+# Misc
+*.class
+*.apk
+*.exe
+*.dll
+
+# Existing entries
+[Rr]elease/
+[Dd]ebug/
+[Bb]in/
+[Oo]bj/
+Sample/
+*/Codefort/*.log
+*/Codefort/*.codefortmap
+Codefort/*.log
+Codefort/*.codefortmap
+*.suo
+*.ncb
+*.bak
+*.pdb
+*.user
+*.aps
+*.userprefs
+ToDo.txt
